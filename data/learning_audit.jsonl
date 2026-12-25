@@ -752,3 +752,17 @@
 {"observed_utc":"2026-12-24T03:41:32+00:00","type":"SCAN","session":"2026-12-23","symbol":"GOOGL","decision":"SKIP","evidence":"20-session relative strength +3.8%; rotate into top two \u2713"}
 {"observed_utc":"2026-12-24T03:41:32+00:00","type":"PAPER_QUEUE","session":"2026-12-23","symbol":"AMD","side":"BUY","why":"20-session relative strength +18.0%; rotate into top two \u2713","execution":"NEXT_NEW_SESSION_OPEN"}
 {"observed_utc":"2026-12-24T03:41:32+00:00","type":"PAPER_QUEUE","session":"2026-12-23","symbol":"AMZN","side":"BUY","why":"20-session relative strength +8.3%; rotate into top two \u2713","execution":"NEXT_NEW_SESSION_OPEN"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"RESEARCH","session":"2026-12-24","selected":{"style":"buy_hold","n":20},"training_end":"2026-09-09","validation_end":"2026-11-04","holdout_start":"2026-11-05","holdout_return":-0.72,"benchmark_return":-0.72,"candidates":13,"note":"Policy chosen using training/validation only. Holdout is a historical backtest."}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"POLICY_UPDATE","session":"2026-12-24","old":null,"new":{"style":"buy_hold","n":20},"explanation":"Selected via separate chronological validation; not GPT weight training"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"SPY","decision":"TARGET","evidence":"Passive SPY benchmark"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"PAPER_QUEUE","session":"2026-12-24","symbol":"SPY","side":"BUY","why":"Passive SPY benchmark","execution":"NEXT_NEW_SESSION_OPEN"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"QQQ","decision":"SKIP","evidence":"20-session relative strength +7.6%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"AAPL","decision":"SKIP","evidence":"20-session relative strength -2.8%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"NVDA","decision":"SKIP","evidence":"20-session relative strength -4.9%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"MSFT","decision":"SKIP","evidence":"20-session relative strength -4.8%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"AMD","decision":"TARGET","evidence":"20-session relative strength +18.5%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"AMZN","decision":"TARGET","evidence":"20-session relative strength +12.2%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"GOOGL","decision":"SKIP","evidence":"20-session relative strength +7.3%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"SCAN","session":"2026-12-24","symbol":"TE","decision":"SKIP","evidence":"20-session relative strength -51.8%; rotate into top two \u2713"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"PAPER_QUEUE","session":"2026-12-24","symbol":"AMD","side":"BUY","why":"20-session relative strength +18.5%; rotate into top two \u2713","execution":"NEXT_NEW_SESSION_OPEN"}
+{"observed_utc":"2026-12-25T03:21:56+00:00","type":"PAPER_QUEUE","session":"2026-12-24","symbol":"AMZN","side":"BUY","why":"20-session relative strength +12.2%; rotate into top two \u2713","execution":"NEXT_NEW_SESSION_OPEN"}
