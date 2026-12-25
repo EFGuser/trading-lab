@@ -234,3 +234,12 @@
 {"checked_utc":"2026-12-24T19:29:52+00:00","type":"DATA_WARNING","symbol":"TE","reason":"Latest completed intraday bar is more than 45 minutes old"}
 {"checked_utc":"2026-12-24T19:29:52+00:00","type":"DATA_WARNING","symbol":"SPY","reason":"Latest completed intraday bar is more than 45 minutes old"}
 {"checked_utc":"2026-12-24T19:29:52+00:00","type":"DATA_WARNING","symbol":"QQQ","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"AAPL","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"NVDA","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"MSFT","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"AMZN","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"AMD","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"GOOGL","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"TE","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"SPY","reason":"Latest completed intraday bar is more than 45 minutes old"}
+{"checked_utc":"2026-12-25T19:17:08+00:00","type":"DATA_WARNING","symbol":"QQQ","reason":"Latest completed intraday bar is more than 45 minutes old"}
